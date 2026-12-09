@@ -1,9 +1,9 @@
 {
     "corte": "2026-11-10",
     "fechaTexto": "10 de noviembre de 2026",
-    "actualizadoEn": "2026-11-23T12:09:10-06:00",
+    "actualizadoEn": "2026-12-09T14:10:16-06:00",
     "totales": {
-        "videos": 523,
+        "videos": 524,
         "reproducciones": 115969248,
         "seguidores": 325983
     },
@@ -20,7 +20,7 @@
             "id": "SLL",
             "nombre": "Salvador Lira López",
             "color": "#01a0c6",
-            "videos": 100,
+            "videos": 101,
             "reproducciones": 24150726,
             "seguidores": 114795
         },
