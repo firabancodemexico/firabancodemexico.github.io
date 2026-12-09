@@ -1,52 +1,52 @@
 {
-    "corte": "2026-11-10",
-    "fechaTexto": "10 de noviembre de 2026",
-    "actualizadoEn": "2026-12-09T14:10:16-06:00",
+    "corte": "2026-12-08",
+    "fechaTexto": "8 de diciembre de 2026",
+    "actualizadoEn": "2026-12-09T15:44:53-06:00",
     "totales": {
-        "videos": 524,
-        "reproducciones": 115969248,
-        "seguidores": 325983
+        "videos": 1053,
+        "reproducciones": 117449800,
+        "seguidores": 332225
     },
     "cdts": [
         {
             "id": "TAN",
             "nombre": "Tantakín",
             "color": "#60824f",
-            "videos": 123,
-            "reproducciones": 48199281,
-            "seguidores": 52875
+            "videos": 120,
+            "reproducciones": 11893235,
+            "seguidores": 53450
         },
         {
             "id": "SLL",
             "nombre": "Salvador Lira López",
             "color": "#01a0c6",
-            "videos": 101,
-            "reproducciones": 24150726,
-            "seguidores": 114795
+            "videos": 362,
+            "reproducciones": 24518995,
+            "seguidores": 115983
         },
         {
             "id": "VIL",
             "nombre": "Villadiego",
             "color": "#e7ae4a",
-            "videos": 100,
-            "reproducciones": 17263059,
-            "seguidores": 53569
+            "videos": 169,
+            "reproducciones": 48534119,
+            "seguidores": 56708
         },
         {
             "id": "LN",
             "nombre": "La Noria",
             "color": "#554024",
-            "videos": 100,
-            "reproducciones": 14732354,
-            "seguidores": 53980
+            "videos": 153,
+            "reproducciones": 14932357,
+            "seguidores": 54136
         },
         {
             "id": "TEZ",
             "nombre": "Tezoyuca",
             "color": "#972c30",
-            "videos": 100,
-            "reproducciones": 11623828,
-            "seguidores": 50764
+            "videos": 249,
+            "reproducciones": 17571094,
+            "seguidores": 51948
         }
     ]
 }
